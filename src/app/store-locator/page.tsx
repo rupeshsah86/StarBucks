@@ -61,14 +61,15 @@ export default function StoreLocatorPage() {
           </div>
         </div>
 
-        {/* Right Map Placeholder */}
+        {/* Right Map */}
         <div className="hidden md:block flex-1 rounded-2xl overflow-hidden bg-gray-100 border border-gray-200 relative">
-          {/* Placeholder for Google Maps API */}
-          <div className="absolute inset-0 flex flex-col items-center justify-center text-gray-400 gap-4">
-            <MapPin size={48} />
-            <p className="text-lg font-medium">Interactive Map Placeholder</p>
-            <p className="text-sm">Google Maps API integration planned for production.</p>
-          </div>
+          <iframe 
+            width="100%" 
+            height="100%" 
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-122.35,47.59,-122.31,47.63&layer=mapnik&marker=47.610,-122.330" 
+            style={{ border: 0 }}
+            title="Starbucks Store Map"
+          ></iframe>
         </div>
 
       </main>

@@ -91,7 +91,7 @@ export function ChatbotWidget() {
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 placeholder="Ask about our menu..."
-                className="w-full bg-gray-100 border-none rounded-full pl-4 pr-12 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-green"
+                className="w-full bg-gray-100 border-none rounded-full pl-4 pr-12 py-3 text-sm text-brand-dark focus:outline-none focus:ring-2 focus:ring-brand-green"
               />
               <button 
                 type="submit"

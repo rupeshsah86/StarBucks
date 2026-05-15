@@ -43,8 +43,12 @@ export function Navbar() {
             </Link>
             
             <div className="flex items-center gap-3">
-              <Button variant="secondary" size="sm">Sign in</Button>
-              <Button variant="primary" size="sm">Join now</Button>
+              <Link href="/account">
+                <Button variant="secondary" size="sm">Sign in</Button>
+              </Link>
+              <Link href="/account">
+                <Button variant="primary" size="sm">Join now</Button>
+              </Link>
             </div>
           </div>
 
@@ -69,8 +73,12 @@ export function Navbar() {
           </nav>
           
           <div className="flex items-center gap-4 mt-auto mb-8">
-            <Button variant="secondary" className="flex-1">Sign in</Button>
-            <Button variant="primary" className="flex-1">Join now</Button>
+            <Link href="/account" className="flex-1">
+              <Button variant="secondary" className="w-full">Sign in</Button>
+            </Link>
+            <Link href="/account" className="flex-1">
+              <Button variant="primary" className="w-full">Join now</Button>
+            </Link>
           </div>
         </div>
       )}

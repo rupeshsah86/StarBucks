@@ -55,8 +55,8 @@ export default function MenuPage() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={handleSearch}
-            className="w-full pl-12 pr-4 py-4 bg-gray-100 border-none rounded-full focus:ring-2 focus:ring-brand-green focus:bg-white transition-colors text-brand-dark font-medium placeholder:text-gray-500 placeholder:font-normal"
-            placeholder='Ask Gemini: "Something warm and not too sweet" (Press Enter)'
+            className="w-full pl-12 pr-28 py-4 bg-gray-100 border-none rounded-full focus:ring-2 focus:ring-brand-green focus:bg-white transition-colors text-brand-dark font-medium placeholder:text-gray-500 placeholder:font-normal"
+            placeholder='Ask Gemini: "Something warm..."'
           />
           <div className="absolute right-4 top-1/2 -translate-y-1/2 flex gap-2">
             <span className="bg-brand-green/10 text-brand-green text-xs font-bold px-2 py-1 rounded">AI Powered</span>
