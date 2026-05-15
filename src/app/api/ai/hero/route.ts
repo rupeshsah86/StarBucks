@@ -31,7 +31,7 @@ Respond in pure JSON only: { "headline": "max 7 words, warm", "subline": "max 15
   } catch (error) {
     console.error("Hero API Error:", error);
     return NextResponse.json({ 
-      headline: `Welcome back, ${userName || "friend"}.`,
+      headline: `Welcome back, friend.`,
       subline: "Ready for your favorite drink?"
     });
   }
