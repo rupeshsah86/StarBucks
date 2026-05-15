@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F9F6F0; /* Cream */
+  --foreground: #1E3932; /* Dark Roast */
+  
+  --color-starbucks-green: #00704A;
+  --color-starbucks-cream: #F9F6F0;
+  --color-starbucks-dark: #1E3932;
+  --color-starbucks-gold: #CBA258;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-green: var(--color-starbucks-green);
+  --color-brand-cream: var(--color-starbucks-cream);
+  --color-brand-dark: var(--color-starbucks-dark);
+  --color-brand-gold: var(--color-starbucks-gold);
+  
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-roboto);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1E3932;
+    --foreground: #F9F6F0;
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
