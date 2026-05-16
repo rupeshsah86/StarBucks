@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { Plus } from "lucide-react";
 
 export interface ProductCardProps {
   id: string;
@@ -24,11 +25,16 @@ export function ProductCard({ id, name, calories, imageUrl }: ProductCardProps) 
           className="object-cover group-hover:scale-105 transition-transform duration-300"
         />
       </div>
-      <div className="flex flex-col justify-center">
+      <div className="flex flex-col justify-center flex-1">
         <h4 className="font-semibold text-brand-dark text-lg mb-1">{name}</h4>
         {calories && (
           <span className="text-gray-500 text-sm">{calories} calories</span>
         )}
+      </div>
+      <div className="flex-shrink-0">
+        <div className="w-8 h-8 rounded-full bg-brand-green/10 flex items-center justify-center text-brand-green group-hover:bg-brand-green group-hover:text-white transition-colors">
+          <Plus size={20} />
+        </div>
       </div>
     </Link>
   );

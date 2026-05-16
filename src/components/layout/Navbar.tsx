@@ -15,9 +15,14 @@ export function Navbar() {
         {/* Left Side: Logo & Primary Nav */}
         <div className="flex items-center gap-8">
           <Link href="/" className="flex-shrink-0">
-            {/* Placeholder Logo */}
-            <div className="w-12 h-12 bg-brand-green rounded-full flex items-center justify-center text-white font-bold text-xl">
-              S
+            {/* Authentic Starbucks Siren Logo */}
+            <div className="w-12 h-12 flex items-center justify-center">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img 
+                src="/starbucks-logo.svg" 
+                alt="Starbucks Logo" 
+                className="w-full h-full object-contain"
+              />
             </div>
           </Link>
           
@@ -43,11 +48,15 @@ export function Navbar() {
             </Link>
             
             <div className="flex items-center gap-3">
-              <Link href="/account">
-                <Button variant="secondary" size="sm">Sign in</Button>
+              <Link href="/signin">
+                <button className="px-4 py-1.5 rounded-full border border-black text-black font-semibold hover:bg-black/5 transition-colors text-sm">
+                  Sign in
+                </button>
               </Link>
-              <Link href="/account">
-                <Button variant="primary" size="sm">Join now</Button>
+              <Link href="/join">
+                <button className="px-4 py-1.5 rounded-full bg-black border border-black text-white font-semibold hover:bg-black/80 transition-colors text-sm">
+                  Join now
+                </button>
               </Link>
             </div>
           </div>
@@ -72,12 +81,16 @@ export function Navbar() {
             <Link href="/gift-cards" className="pb-4 border-b border-gray-100">Gift Cards</Link>
           </nav>
           
-          <div className="flex items-center gap-4 mt-auto mb-8">
-            <Link href="/account" className="flex-1">
-              <Button variant="secondary" className="w-full">Sign in</Button>
+          <div className="flex flex-col gap-4 mt-auto mb-8">
+            <Link href="/signin" className="w-full">
+              <button className="w-full py-3 rounded-full border border-black text-black font-semibold hover:bg-black/5 transition-colors">
+                Sign in
+              </button>
             </Link>
-            <Link href="/account" className="flex-1">
-              <Button variant="primary" className="w-full">Join now</Button>
+            <Link href="/join" className="w-full">
+              <button className="w-full py-3 rounded-full bg-black border border-black text-white font-semibold hover:bg-black/80 transition-colors">
+                Join now
+              </button>
             </Link>
           </div>
         </div>

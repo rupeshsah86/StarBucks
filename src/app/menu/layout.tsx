@@ -1,5 +1,8 @@
+"use client";
+
 import React from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { ChatbotWidget } from "@/components/ui/ChatbotWidget";
@@ -23,6 +26,13 @@ export default function MenuLayout({
     { name: "Snacks & Sweets", slug: "snacks-sweets" },
   ];
 
+  const pathname = usePathname();
+
+  const isMenu = pathname === "/menu" || pathname.startsWith("/menu/product") || pathname.includes("#");
+  const isFeatured = pathname === "/menu/featured";
+  const isPrevious = pathname === "/menu/previous";
+  const isFavorites = pathname === "/menu/favorites";
+
   return (
     <div className="flex flex-col min-h-screen bg-white">
       <Navbar />
@@ -30,16 +40,16 @@ export default function MenuLayout({
       {/* Sub-nav for Menu/Featured/Previous */}
       <div className="border-b border-gray-200 bg-gray-50">
         <div className="max-w-[1280px] mx-auto px-4 h-14 flex items-center gap-8 font-semibold text-sm">
-          <Link href="/menu" className="text-brand-dark border-b-2 border-brand-green h-full flex items-center">
+          <Link href="/menu" className={`${isMenu ? "text-brand-dark border-b-2 border-brand-green" : "text-gray-500 hover:text-brand-dark"} h-full flex items-center`}>
             Menu
           </Link>
-          <Link href="/menu/featured" className="text-gray-500 hover:text-brand-dark h-full flex items-center">
+          <Link href="/menu/featured" className={`${isFeatured ? "text-brand-dark border-b-2 border-brand-green" : "text-gray-500 hover:text-brand-dark"} h-full flex items-center`}>
             Featured
           </Link>
-          <Link href="/menu/previous" className="text-gray-500 hover:text-brand-dark h-full flex items-center">
+          <Link href="/menu/previous" className={`${isPrevious ? "text-brand-dark border-b-2 border-brand-green" : "text-gray-500 hover:text-brand-dark"} h-full flex items-center`}>
             Previous
           </Link>
-          <Link href="/menu/favorites" className="text-gray-500 hover:text-brand-dark h-full flex items-center">
+          <Link href="/menu/favorites" className={`${isFavorites ? "text-brand-dark border-b-2 border-brand-green" : "text-gray-500 hover:text-brand-dark"} h-full flex items-center`}>
             Favorites
           </Link>
         </div>
